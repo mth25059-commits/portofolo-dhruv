@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhruv - UI/UX Designer & AI Automation Engineer</title>
+  <meta name="description" content="Dhruv is a UI/UX designer and AI automation engineer building award-winning websites, Telegram bots, and scalable VPS deployments.">
+  <meta property="og:title" content="Dhruv - UI/UX Designer & AI Automation Engineer">
+  <meta property="og:description" content="Crafting digital experiences that blend design, AI automation, and robust infrastructure.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Liquid floating background -->
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="liquid-orb liquid-orb-1"></div>
+    <div class="liquid-orb liquid-orb-2"></div>
+    <div class="liquid-orb liquid-orb-3"></div>
+    <div class="liquid-orb liquid-orb-4"></div>
+    <div class="liquid-orb liquid-orb-5"></div>
+    <div class="liquid-mesh"></div>
+    <div class="liquid-conic"></div>
+    <div class="liquid-particles" id="liquidParticles"></div>
+    <div class="liquid-noise"></div>
+  </div>
+
+  <!-- Animated background lines -->
+  <div class="bg-lines" aria-hidden="true">
+    <div class="bg-line bg-line-1"></div>
+    <div class="bg-line bg-line-2"></div>
+    <div class="bg-line bg-line-3"></div>
+    <div class="bg-line bg-line-4"></div>
+    <div class="bg-line bg-line-5"></div>
+    <div class="bg-line-h bg-line-h-1"></div>
+    <div class="bg-line-h bg-line-h-2"></div>
+    <div class="bg-line-h bg-line-h-3"></div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrapper" id="nav">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo" data-magnetic>
+        <span class="nav-logo-mark">D</span>
+        <span class="nav-logo-text">Dhruv</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#work" data-magnetic data-nav="work">Work</a></li>
+        <li><a href="#about" data-magnetic data-nav="about">About</a></li>
+        <li><a href="#skills" data-magnetic data-nav="skills">Skills</a></li>
+        <li><a href="#experience" data-magnetic data-nav="experience">Experience</a></li>
+        <li><a href="#contact" class="nav-cta" data-magnetic data-nav="contact">Get in touch</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Get in touch</a>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero with video background -->
+    <section class="hero" id="hero">
+      <div class="hero-video-wrapper">
+        <div class="hero-sprite"></div>
+        <div class="hero-mask"></div>
+      </div>
+      <div class="hero-glass" id="heroGlass"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-up">UI/UX Design &middot; AI Automation &middot; VPS Infrastructure</p>
+        <h1 class="hero-title reveal-up">
+          Building digital<br>
+          experiences that<br>
+          <span class="hero-title-accent">feel alive.</span>
+        </h1>
+        <p class="hero-sub reveal-up">
+          I design and ship award-winning websites, AI-powered Telegram bots, and full-stack deployments that scale on VPS.
+        </p>
+        <div class="hero-cta-row reveal-up">
+          <a href="#work" class="btn btn-primary" data-magnetic>
+            <span>View selected work</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost" data-magnetic>
+            <span>Start a project</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Scroll-driven cinematic section with UI assembly video in grid -->
+    <section class="scroll-cinema" id="scroll-cinema">
+      <div class="scroll-cinema-pin" id="cinemaPin">
+        <div class="cinema-grid">
+          <!-- Left: Video sprite -->
+          <div class="cinema-video-side">
+            <div class="cinema-video-frame">
+              <div class="cinema-video-sprite" id="cinemaBg"></div>
+              <div class="cinema-video-glow"></div>
+            </div>
+          </div>
+          <!-- Right: Glass text panels -->
+          <div class="cinema-text-side">
+            <div class="cinema-glass">
+              <div class="cinema-text-panel" data-panel="0">
+                <p class="cinema-eyebrow">Design Philosophy</p>
+                <h2 class="cinema-title">Every pixel<br><span class="text-accent">has a purpose.</span></h2>
+                <p class="cinema-body">I do not decorate. I communicate. Each layout decision, each interaction, each transition exists to guide the user from confusion to clarity.</p>
+              </div>
+              <div class="cinema-text-panel" data-panel="1">
+                <p class="cinema-eyebrow">Craft</p>
+                <h2 class="cinema-title">Built with<br><span class="text-accent">obsessive detail.</span></h2>
+                <p class="cinema-body">From the easing curve of a hover state to the kerning of a headline, nothing is accidental. The difference between good and great is 200 micro-decisions.</p>
+              </div>
+              <div class="cinema-text-panel" data-panel="2">
+                <p class="cinema-eyebrow">Motion</p>
+                <h2 class="cinema-title">Movement that<br><span class="text-accent">means something.</span></h2>
+                <p class="cinema-body">Animation is not decoration. It is feedback, hierarchy, and storytelling. When the page moves, it moves with intent.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cinema-progress-dots" id="cinemaProgress">
+          <span class="cinema-dot" data-dot="0"></span>
+          <span class="cinema-dot" data-dot="1"></span>
+          <span class="cinema-dot" data-dot="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee strip -->
+    <section class="marquee-section" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>UI/UX Design</span><span class="marquee-dot"></span>
+          <span>AI Automation</span><span class="marquee-dot"></span>
+          <span>Telegram Bots</span><span class="marquee-dot"></span>
+          <span>VPS Deployment</span><span class="marquee-dot"></span>
+          <span>Web Development</span><span class="marquee-dot"></span>
+          <span>Brand Identity</span><span class="marquee-dot"></span>
+          <span>UI/UX Design</span><span class="marquee-dot"></span>
+          <span>AI Automation</span><span class="marquee-dot"></span>
+          <span>Telegram Bots</span><span class="marquee-dot"></span>
+          <span>VPS Deployment</span><span class="marquee-dot"></span>
+          <span>Web Development</span><span class="marquee-dot"></span>
+          <span>Brand Identity</span><span class="marquee-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-title reveal-up">
+              I turn ideas into<br>
+              <span class="text-accent">shipped products.</span>
+            </h2>
+            <p class="about-body reveal-up">
+              I am Dhruv, a 20-year-old UI/UX designer and AI automation engineer from Delhi. I studied at Delhi University and turned my obsession with design and technology into a craft. I build websites that feel premium, Telegram bots that automate real work, and VPS deployments that stay online under load.
+            </p>
+            <p class="about-body reveal-up">
+              My approach is simple: design with intent, build with precision, ship with confidence. Whether it is a gym membership platform, a medical clinic site, or a creative agency landing page, I handle everything from the first wireframe to the final server deploy.
+            </p>
+            <div class="about-stats reveal-up">
+              <div class="stat">
+                <span class="stat-num" data-count="15">0</span>
+                <span class="stat-label">Projects shipped</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="8">0</span>
+                <span class="stat-label">Happy clients</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="100">0</span>
+                <span class="stat-label">Percent commitment</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual reveal-up">
+            <div class="about-card">
+              <div class="about-card-inner">
+                <div class="about-card-header">
+                  <span class="about-card-label">Currently</span>
+                  <span class="about-card-status"><span class="status-dot"></span> Available for work</span>
+                </div>
+                <div class="about-card-body">
+                  <p class="about-card-title">Designing & building</p>
+                  <p class="about-card-desc">AI-powered web experiences and Telegram automation bots. Deploying on VPS for production reliability. Based in Delhi, working with clients worldwide.</p>
+                </div>
+                <div class="about-card-tags">
+                  <span class="tag">Figma</span>
+                  <span class="tag">React</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">Vercel</span>
+                  <span class="tag">VPS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Projects - Luxury Edition -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="work-header reveal-up">
+          <p class="work-eyebrow">Portfolio</p>
+          <h2 class="section-title">
+            Selected <span class="text-accent">work</span>
+          </h2>
+          <p class="section-sub">A mix of client projects and demos. Each one built from scratch, deployed live.</p>
+        </div>
+        <div class="work-grid">
+
+          <!-- Project 1: Almighty Gym -->
+          <article class="project-card project-card-featured reveal-up" data-tilt>
+            <a href="https://almightyadmingym.vercel.app/" target="_blank" rel="noopener" class="project-link">
+              <div class="project-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop&q=80" alt="Almighty Gym - dark premium fitness website" loading="lazy">
+                <div class="project-overlay">
+                  <span class="project-visit">Visit live site</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">Web Design & Development</span>
+                </div>
+                <h3 class="project-title">Almighty Gym</h3>
+                <p class="project-desc">Premium fitness club website with membership plans, trainer profiles, equipment showcase, and WhatsApp booking integration.</p>
+                <div class="project-tags">
+                  <span>UI/UX</span>
+                  <span>React</span>
+                  <span>Vercel</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 2: Dr Vivek Gogia -->
+          <article class="project-card reveal-up" data-tilt>
+            <a href="https://dr-vivek-gogia.vercel.app/" target="_blank" rel="noopener" class="project-link">
+              <div class="project-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop&q=80" alt="Dr Vivek Gogia - ENT specialist clinic website" loading="lazy">
+                <div class="project-overlay">
+                  <span class="project-visit">Visit live site</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">Web Design & Development</span>
+                </div>
+                <h3 class="project-title">Dr. Vivek Gogia</h3>
+                <p class="project-desc">ENT specialist clinic website with appointment booking, service catalog, gallery, and WhatsApp consultation integration.</p>
+                <div class="project-tags">
+                  <span>UI/UX</span>
+                  <span>React</span>
+                  <span>Healthcare</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 3: DEMA -->
+          <article class="project-card reveal-up" data-tilt>
+            <a href="https://dema-gamma.vercel.app/" target="_blank" rel="noopener" class="project-link">
+              <div class="project-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=600&fit=crop&q=80" alt="DEMA - creative agency portfolio website" loading="lazy">
+                <div class="project-overlay">
+                  <span class="project-visit">Visit live site</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">UI/UX & Frontend</span>
+                </div>
+                <h3 class="project-title">DEMA Studio</h3>
+                <p class="project-desc">Creative agency portfolio with animated marquees, project case studies, and a bold editorial layout that moves.</p>
+                <div class="project-tags">
+                  <span>UI/UX</span>
+                  <span>Animation</span>
+                  <span>Agency</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 4: AI Telegram Bot (demo) -->
+          <article class="project-card reveal-up" data-tilt>
+            <div class="project-link">
+              <div class="project-image-wrapper project-image-demo">
+                <div class="demo-visual demo-bot">
+                  <div class="demo-bot-chat">
+                    <div class="demo-bot-msg demo-bot-msg-user">Summarize today's meetings</div>
+                    <div class="demo-bot-msg demo-bot-msg-bot">You had 3 meetings. Key action items:<br>1. Ship landing page<br>2. Review API spec<br>3. Sync with design team</div>
+                    <div class="demo-bot-typing">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-overlay">
+                  <span class="project-visit">Demo showcase</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">AI Automation</span>
+                </div>
+                <h3 class="project-title">AI Telegram Bot</h3>
+                <p class="project-desc">Custom Telegram bot powered by OpenAI. Handles customer queries, summarizes conversations, and automates workflows 24/7.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>OpenAI API</span>
+                  <span>Telegram</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: VPS Infrastructure (demo) -->
+          <article class="project-card reveal-up" data-tilt>
+            <div class="project-link">
+              <div class="project-image-wrapper project-image-demo">
+                <div class="demo-visual demo-vps">
+                  <div class="demo-vps-screen">
+                    <div class="demo-vps-bar">
+                      <span class="demo-vps-dot red"></span>
+                      <span class="demo-vps-dot yellow"></span>
+                      <span class="demo-vps-dot green"></span>
+                      <span class="demo-vps-title">root@vps: ~</span>
+                    </div>
+                    <div class="demo-vps-body">
+                      <p class="demo-vps-line"><span class="demo-vps-prompt">$</span> docker ps</p>
+                      <p class="demo-vps-line demo-vps-out">3 containers running</p>
+                      <p class="demo-vps-line"><span class="demo-vps-prompt">$</span> nginx -t</p>
+                      <p class="demo-vps-line demo-vps-out">syntax ok &middot; test successful</p>
+                      <p class="demo-vps-line"><span class="demo-vps-prompt">$</span> uptime</p>
+                      <p class="demo-vps-line demo-vps-out">load: 0.12 &middot; 99.98% availability</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-overlay">
+                  <span class="project-visit">Demo showcase</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">DevOps & Infrastructure</span>
+                </div>
+                <h3 class="project-title">VPS Deployment</h3>
+                <p class="project-desc">Full VPS setup with Docker, Nginx reverse proxy, SSL certificates, and monitoring. Production-grade hosting that stays fast under traffic.</p>
+                <div class="project-tags">
+                  <span>Docker</span>
+                  <span>Nginx</span>
+                  <span>Linux</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Brand Identity (demo) -->
+          <article class="project-card reveal-up" data-tilt>
+            <div class="project-link">
+              <div class="project-image-wrapper project-image-demo">
+                <div class="demo-visual demo-brand">
+                  <div class="demo-brand-grid">
+                    <div class="demo-brand-tile demo-brand-tile-1"></div>
+                    <div class="demo-brand-tile demo-brand-tile-2"></div>
+                    <div class="demo-brand-tile demo-brand-tile-3"></div>
+                    <div class="demo-brand-tile demo-brand-tile-4"></div>
+                  </div>
+                </div>
+                <div class="project-overlay">
+                  <span class="project-visit">Demo showcase</span>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-year">2025</span>
+                  <span class="project-role">Brand & Identity</span>
+                </div>
+                <h3 class="project-title">Brand Identity Systems</h3>
+                <p class="project-desc">Logo design, color systems, and typography selection for startups and local businesses. Identity that scales from favicon to billboard.</p>
+                <div class="project-tags">
+                  <span>Figma</span>
+                  <span>Branding</span>
+                  <span>Logo</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="skills-header reveal-up">
+          <h2 class="section-title">What I work with</h2>
+          <p class="section-sub">Tools and technologies I use to design, build, and deploy.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal-up">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3 class="skill-card-title">Design</h3>
+            </div>
+            <p class="skill-card-desc">Crafting visual systems that communicate clearly. From wireframes to high-fidelity prototypes, every screen is designed with purpose and precision.</p>
+            <ul class="skill-list">
+              <li>Figma</li>
+              <li>Adobe XD</li>
+              <li>Prototyping</li>
+              <li>Design Systems</li>
+              <li>Wireframing</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="skill-card-title">Development</h3>
+            </div>
+            <p class="skill-card-desc">Building fast, responsive, and animated websites. Vanilla JS for control, React for scale, GSAP for cinematic motion that feels alive.</p>
+            <ul class="skill-list">
+              <li>HTML / CSS / JS</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Tailwind CSS</li>
+              <li>GSAP</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><circle cx="12" cy="16" r="1"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <h3 class="skill-card-title">AI Automation</h3>
+            </div>
+            <p class="skill-card-desc">Building intelligent Telegram bots and automation pipelines powered by OpenAI. Automating customer support, content summarization, and business workflows 24/7.</p>
+            <ul class="skill-list">
+              <li>OpenAI API</li>
+              <li>Telegram Bots</li>
+              <li>Python</li>
+              <li>Workflow Automation</li>
+              <li>API Integration</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3 class="skill-card-title">Infrastructure</h3>
+            </div>
+            <p class="skill-card-desc">Deploying and managing production servers on VPS. Docker containers, Nginx reverse proxy, SSL certificates, and monitoring for 99.9% uptime.</p>
+            <ul class="skill-list">
+              <li>VPS Management</li>
+              <li>Docker</li>
+              <li>Nginx</li>
+              <li>SSL / Security</li>
+              <li>Vercel Deployment</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="experience-header reveal-up">
+          <h2 class="section-title">Experience</h2>
+          <p class="section-sub">My journey building and shipping digital products.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 - Present</span>
+              <h3 class="timeline-role">Freelance UI/UX Designer & AI Engineer</h3>
+              <p class="timeline-desc">Designing and developing websites for gyms, medical clinics, and creative agencies. Building AI Telegram bots for business automation. Managing VPS deployments for production reliability.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024</span>
+              <h3 class="timeline-role">Web Developer & Designer</h3>
+              <p class="timeline-desc">Started building client websites with React and Vercel. Learned AI integration with OpenAI APIs. Shipped first production Telegram bot for automated customer support.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2023</span>
+              <h3 class="timeline-role">Learning & Building</h3>
+              <p class="timeline-desc">Dived deep into UI/UX design principles, Figma, and frontend development. Explored VPS hosting, Docker, and Linux server management. Built first demo projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="testimonials-header reveal-up">
+          <h2 class="section-title">What clients say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal-up">
+            <p class="testimonial-quote">"Dhruv built our gym website in under a week. The design is stunning and the WhatsApp booking integration brought us 40 new leads in the first month."</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Arjun Sharma</span>
+              <span class="testimonial-role">Owner, Almighty Gym</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal-up">
+            <p class="testimonial-quote">"The clinic website looks professional and trustworthy. Appointment bookings doubled after launch. Dhruv understood our medical audience perfectly."</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Dr. Vivek Gogia</span>
+              <span class="testimonial-role">ENT Specialist, Delhi NCR</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal-up">
+            <p class="testimonial-quote">"Our agency portfolio went from bland to Awwwards-level. The animations are smooth, the layout is bold, and it loads fast. Exactly what we needed."</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Krishan Kumar</span>
+              <span class="testimonial-role">Founder, DEMA Studio</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA - Luxury Edition with Form -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-luxury reveal-up">
+          <div class="contact-luxury-glow"></div>
+          <div class="contact-luxury-inner">
+            <p class="contact-luxury-eyebrow">Let's create together</p>
+            <h2 class="contact-luxury-title">
+              Ready to craft<br>
+              <span class="text-accent">something extraordinary.</span>
+            </h2>
+            <p class="contact-luxury-sub">
+              Every great project starts with a conversation. Fill the form below and I will get back to you directly on Telegram.
+            </p>
+
+            <!-- Contact Form -->
+            <form class="contact-form" id="contactForm">
+              <div class="contact-form-grid">
+                <div class="contact-form-field">
+                  <label for="cf-name">Your name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="John Doe" required>
+                </div>
+                <div class="contact-form-field">
+                  <label for="cf-email">Email address</label>
+                  <input type="email" id="cf-email" name="email" placeholder="john@example.com" required>
+                </div>
+              </div>
+              <div class="contact-form-field">
+                <label for="cf-type">Project type</label>
+                <select id="cf-type" name="type" required>
+                  <option value="" disabled selected>Choose a service</option>
+                  <option value="Web Design">Web Design & Development</option>
+                  <option value="AI Bot">AI Telegram Bot</option>
+                  <option value="VPS">VPS Deployment & Infrastructure</option>
+                  <option value="Branding">Brand Identity & UI/UX</option>
+                  <option value="Other">Something else</option>
+                </select>
+              </div>
+              <div class="contact-form-field">
+                <label for="cf-message">Tell me about your project</label>
+                <textarea id="cf-message" name="message" rows="4" placeholder="Brief description of what you need, timeline, budget range..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-large contact-form-submit" id="cfSubmit" data-magnetic>
+                <span class="cf-submit-text">Send message</span>
+              </button>
+              <p class="contact-form-status" id="cfStatus"></p>
+            </form>
+
+            <div class="contact-luxury-divider"></div>
+            <div class="contact-luxury-links">
+              <div class="contact-luxury-link-item">
+                <span class="contact-luxury-link-label">Email</span>
+                <a href="mailto:jdevi8866@gmail.com" data-magnetic>jdevi8866@gmail.com</a>
+              </div>
+              <div class="contact-luxury-link-item">
+                <span class="contact-luxury-link-label">Website</span>
+                <a href="https://dhruvdeveloper.me" target="_blank" rel="noopener" data-magnetic>dhruvdeveloper.me</a>
+              </div>
+              <div class="contact-luxury-link-item">
+                <span class="contact-luxury-link-label">WhatsApp</span>
+                <a href="https://wa.me/918882838026" target="_blank" rel="noopener" data-magnetic>+91 88828 38026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer - Luxury Edition -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-luxury">
+        <div class="footer-luxury-glow"></div>
+        <div class="footer-luxury-top">
+          <div class="footer-luxury-brand">
+            <div class="footer-luxury-logo">
+              <span class="footer-luxury-mark">D</span>
+              <div class="footer-luxury-name">
+                <span class="footer-luxury-logo-text">Dhruv</span>
+                <span class="footer-luxury-tag">UI/UX Design & AI Automation</span>
+              </div>
+            </div>
+            <p class="footer-luxury-desc">Crafting digital experiences that blend premium design, intelligent automation, and robust infrastructure. Based in Delhi, working worldwide.</p>
+          </div>
+          <div class="footer-luxury-nav">
+            <span class="footer-luxury-nav-label">Navigate</span>
+            <a href="#work" data-magnetic>Selected Work</a>
+            <a href="#about" data-magnetic>About</a>
+            <a href="#skills" data-magnetic>Skills</a>
+            <a href="#experience" data-magnetic>Experience</a>
+            <a href="#contact" data-magnetic>Contact</a>
+          </div>
+          <div class="footer-luxury-connect">
+            <span class="footer-luxury-nav-label">Connect</span>
+            <a href="mailto:jdevi8866@gmail.com" data-magnetic>jdevi8866@gmail.com</a>
+            <a href="https://wa.me/918882838026" target="_blank" rel="noopener" data-magnetic>WhatsApp</a>
+            <a href="https://dhruvdeveloper.me" target="_blank" rel="noopener" data-magnetic>dhruvdeveloper.me</a>
+          </div>
+        </div>
+        <div class="footer-luxury-divider"></div>
+        <div class="footer-luxury-bottom">
+          <p>&copy; 2025 Dhruv. All rights reserved.</p>
+          <p>Designed and powered by <span class="text-accent">Dhruv</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+
+  <!-- Floating Quick Contact Toggle -->
+  <div class="quick-contact-toggle" id="qcToggle" aria-label="Quick contact">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </svg>
+    <span class="qc-toggle-tooltip">Quick contact</span>
+  </div>
+
+  <!-- Quick Contact Slide-in Panel -->
+  <div class="quick-contact-overlay" id="qcOverlay"></div>
+  <div class="quick-contact-panel" id="qcPanel" role="dialog" aria-label="Quick contact form">
+    <div class="qc-header">
+      <div class="qc-header-info">
+        <h3 class="qc-title">Let's talk</h3>
+        <p class="qc-subtitle">Send me a message and I will reply on Telegram.</p>
+      </div>
+      <button class="qc-close" id="qcClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <form class="qc-form" id="qcForm">
+      <div class="qc-field">
+        <label for="qc-name">Name</label>
+        <input type="text" id="qc-name" name="name" placeholder="Your full name" required autocomplete="name">
+      </div>
+      <div class="qc-field">
+        <label for="qc-email">Email</label>
+        <input type="email" id="qc-email" name="email" placeholder="you@example.com" required autocomplete="email">
+      </div>
+      <div class="qc-field">
+        <label for="qc-project">Project name</label>
+        <input type="text" id="qc-project" name="project" placeholder="What do you need built?" required>
+      </div>
+      <div class="qc-field">
+        <label for="qc-message">Message</label>
+        <textarea id="qc-message" name="message" rows="3" placeholder="Tell me more about your project, timeline, budget..." required></textarea>
+        <span class="qc-char-count" id="qcCharCount">0 / 500</span>
+      </div>
+      <button type="submit" class="qc-submit" id="qcSubmit">
+        <span class="qc-submit-text">Send to Telegram</span>
+        <svg class="qc-submit-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+      <p class="qc-status" id="qcStatus"></p>
+    </form>
+  </div>
+
+  <!-- WhatsApp Toggle -->
+  <div class="wa-toggle" id="waToggle">
+    <a href="https://wa.me/918882838026?text=Hi%20Dhruv%2C%20I%20found%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." 
+       target="_blank" rel="noopener" class="wa-btn" aria-label="Chat on WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      <span class="wa-tooltip">Chat with me</span>
+    </a>
+  </div>
+</body>
+</html>

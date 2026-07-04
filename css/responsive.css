@@ -1,0 +1,223 @@
+/* ============================================
+   Responsive - Mobile breakpoints
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-visual {
+    max-width: 500px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  /* Nav */
+  .nav-links {
+    display: none;
+  }
+  .nav-burger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero-title {
+    font-size: clamp(2rem, 10vw, 3.5rem);
+  }
+  .hero-cta-row {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  /* Work grid */
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-card-featured {
+    grid-column: span 1;
+  }
+  .project-card-featured .project-image-wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* About stats */
+  .about-stats {
+    gap: 1.5rem;
+  }
+
+  /* Contact form */
+  .contact-luxury {
+    padding: 2rem 1.5rem;
+  }
+  .contact-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-luxury-links {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  /* Footer luxury */
+  .footer-luxury-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .footer-luxury-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Contact */
+  .contact-cta-row {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 2.5rem;
+  }
+
+  /* Footer */
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  .footer-right {
+    gap: 1.25rem;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Timeline */
+  .timeline-item {
+    padding-left: 2rem;
+  }
+
+  /* Section padding */
+  .section-title {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .hero-eyebrow {
+    font-size: 0.6875rem;
+    letter-spacing: 0.12em;
+  }
+  .project-info {
+    padding: 1.25rem;
+  }
+  .skill-card {
+    padding: 1.5rem;
+  }
+  .testimonial {
+    padding: 1.5rem;
+  }
+  .about-card-inner {
+    padding: 1.5rem;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+  }
+  .marquee-track {
+    animation: none;
+  }
+  .hero-title-accent {
+    animation: none;
+    background: none;
+    -webkit-text-fill-color: var(--accent);
+    color: var(--accent);
+  }
+  .scroll-line {
+    animation: none;
+    opacity: 0.3;
+  }
+  .liquid-orb { animation: none !important; }
+  .liquid-mesh { animation: none !important; }
+  .liquid-conic { animation: none !important; }
+  .liquid-particle { animation: none !important; display: none; }
+  .hero-sprite {
+    animation: none;
+    background-position: 0% 0%;
+    opacity: 0.35;
+  }
+  .scroll-cinema {
+    height: auto;
+  }
+  .scroll-cinema-pin {
+    position: relative;
+    height: auto;
+    padding: 4rem 0;
+  }
+  .cinema-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .cinema-video-frame {
+    aspect-ratio: 16 / 10;
+  }
+  .cinema-glass {
+    min-height: auto;
+  }
+  .cinema-text-panel {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    opacity: 1;
+    transform: none;
+  }
+  .cinema-text-panel[data-panel="1"],
+  .cinema-text-panel[data-panel="2"] {
+    display: none;
+  }
+  .cinema-progress-dots {
+    display: none;
+  }
+  .bg-lines {
+    display: none;
+  }
+  .hero-glass {
+    display: none;
+  }
+  .cursor-dot {
+    display: none;
+  }
+  body {
+    cursor: auto;
+  }
+}

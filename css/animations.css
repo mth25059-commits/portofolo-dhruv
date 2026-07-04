@@ -1,0 +1,94 @@
+/* ============================================
+   Animations - GSAP scroll reveals & effects
+   ============================================ */
+
+/* Reveal-up initial state (GSAP animates to visible) */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Marquee pause on hover */
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Project card tilt transition */
+.project-card {
+  transform-style: preserve-3d;
+  transition: transform 0.6s var(--ease-out), border-color 0.4s, box-shadow 0.4s;
+}
+.project-card:hover {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Magnetic button transition */
+.btn {
+  transition: transform 0.4s var(--ease-out), background 0.3s, border-color 0.3s, color 0.3s, box-shadow 0.4s;
+}
+
+[data-magnetic] {
+  transition: transform 0.4s var(--ease-out);
+}
+
+/* Nav link underline */
+.nav-links a {
+  position: relative;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 0.3s var(--ease-out);
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-cta::after { display: none; }
+
+/* Hero title gradient shimmer on accent word */
+.hero-title-accent {
+  background: linear-gradient(90deg, var(--accent), #f0d678, var(--accent));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+@keyframes shimmer {
+  to { background-position: 200% center; }
+}
+
+/* Grain overlay (fixed, pointer-events none) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' /%3E%3C/svg%3E");
+}
+
+/* Stat counter pulse */
+.stat-num {
+  transition: transform 0.3s var(--ease-out);
+}
+.stat:hover .stat-num {
+  transform: scale(1.1);
+}
+
+/* Skill card hover glow */
+.skill-card:hover .skill-card-icon {
+  box-shadow: 0 0 20px rgba(212, 168, 67, 0.2);
+}
+
+/* Timeline marker pulse */
+.timeline-marker {
+  transition: box-shadow 0.3s;
+}
+.timeline-item:hover .timeline-marker {
+  box-shadow: 0 0 0 6px rgba(212, 168, 67, 0.2);
+}
